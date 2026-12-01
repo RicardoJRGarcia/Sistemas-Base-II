@@ -45,8 +45,8 @@ Python 3.12+
 Runtime de ANTLR4 para Python (antlr4-python3-runtime) y Java
 
 Clonar repositorio
-git clone [https://github.com/](https://github.com/)[tu-usuario-o-equipo]/cobol-to-python-transpiler.git
-cd cobol-to-python-transpiler
+git clone https://github.com/RicardoJRGarcia/Sistemas-Base-II.git
+cd Sistemas-Base-II/producto-integrador
 
 Ejecutar un programa COBOL y generar su equivalente en Python
 python src/main.py tests/valid/contador.cbl
