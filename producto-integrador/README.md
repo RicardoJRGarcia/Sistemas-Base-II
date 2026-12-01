@@ -1,14 +1,17 @@
 Transpilador COBOL a Python
 
+
 Información del Curso
 Materia: Programación de Sistemas de Base 2
 Institución: Universidad Autónoma de Tamaulipas
 Semestre 2026-3
 Profesor: Muñoz Quintero Dante Adolfo
 
+
 Integrantes
 
 Rosales García Ricardo Javier - 2183330159
+
 
 Descripción del Lenguaje
 COBOL TO PYTHON es un subconjunto estructurado de COBOL orientado a declaraciones de datos 
@@ -29,7 +32,7 @@ PROCEDURE DIVISION.
         DISPLAY WS-CONTADOR.
     END-PERFORM.
 
-Fases del Compilador
+
 Fases del Compilador
 Lexer (2026-1) — Tokenización léxica a partir de CobolBasic.g4
 
