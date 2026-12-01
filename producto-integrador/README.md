@@ -80,6 +80,9 @@ Reportes de Error
 El transpilador centraliza los errores con ubicación exacta (fase, línea, columna) y descripción:
 
 [LEXER] Línea 3, Columna 14: Token o carácter no reconocido
+
 [PARSER] Línea 8, Columna 22: Se esperaba '.' al final de la sentencia
+
 [SEMANTIC] Línea 11, Columna 10: Variable 'WS-TOTAL' no declarada en WORKING-STORAGE SECTION
+
 [RUNTIME] Línea 14: División por cero durante la ejecución del código generado
