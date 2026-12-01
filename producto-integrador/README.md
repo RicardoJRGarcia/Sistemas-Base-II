@@ -8,7 +8,7 @@ Profesor: Muñoz Quintero Dante Adolfo
 
 Integrantes
 
-Rosales García Ricardo Javier
+Rosales García Ricardo Javier - 2183330159
 
 Descripción del Lenguaje
 COBOL TO PYTHON es un subconjunto estructurado de COBOL orientado a declaraciones de datos 
