@@ -55,6 +55,7 @@ Ejecutar un programa COBOL y generar su equivalente en Python
 python src/main.py tests/valid/contador.cbl
 
 cobol-to-python-transpiler/
+
 ├── grammar/            Gramática formal CobolBasic.g4
 
 ├── generated/          Archivos generados por ANTLR (Lexer, Parser, Visitor)
