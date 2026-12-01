@@ -56,9 +56,13 @@ python src/main.py tests/valid/contador.cbl
 
 cobol-to-python-transpiler/
 ├── grammar/            Gramática formal CobolBasic.g4
+
 ├── generated/          Archivos generados por ANTLR (Lexer, Parser, Visitor)
+
 ├── src/                Código fuente (ast_nodes.py, ast_builder.py, codegen.py, main.py)
+
 ├── tests/              Casos de prueba (valid/, invalid/, test_runner.py)
+
 └── docs/               Documentación técnica y entregable PDF
 
 Tokens Reconocidos
